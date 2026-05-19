@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Claude Code internal state
+.claude/
+
+# Logs
+*.log
